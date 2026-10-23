@@ -40,3 +40,6 @@ next-env.d.ts
 .windsurf
 
 .vercel
+
+# notas internas con credenciales
+RESUMEN.md
