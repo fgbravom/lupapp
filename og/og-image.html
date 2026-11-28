@@ -1,0 +1,43 @@
+<!doctype html>
+<!--
+  Fuente de app/opengraph-image.png (vista previa al compartir el enlace en WhatsApp, redes, etc.).
+  Para regenerarla: abre este archivo con un navegador a 1200x630 y captura la pantalla.
+-->
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      * { box-sizing: border-box; margin: 0; }
+      html, body { width: 1200px; height: 630px; }
+      body {
+        font-family: 'DM Sans', 'Segoe UI', system-ui, Arial, sans-serif;
+        background: #fafaf8; color: #111827;
+        display: flex; flex-direction: column; justify-content: center; padding: 0 96px;
+      }
+      .logo { height: 72px; width: auto; align-self: flex-start; }
+      h1 { margin-top: 40px; font-size: 76px; font-weight: 800; letter-spacing: -2px; line-height: 1.05; }
+      h1 span { color: #e63030; }
+      p { margin-top: 22px; font-size: 32px; color: #4b5563; }
+      p b { color: #111827; }
+      .grades { margin-top: 44px; display: flex; gap: 18px; }
+      .g {
+        width: 76px; height: 76px; border-radius: 50%; border: 5px solid; display: flex;
+        align-items: center; justify-content: center; font-size: 38px; font-weight: 800;
+      }
+    </style>
+  </head>
+  <body>
+    <img class="logo" src="../public/lupappfondoclaro.svg" alt="" />
+    <h1>Ese producto que comes todos los días <span>tiene nota.</span></h1>
+    <p>La misma escala del colegio, <b>aplicada a la comida chilena.</b></p>
+    <div class="grades">
+      <div class="g" style="color:#00B86B;background:#00B86B1f">7</div>
+      <div class="g" style="color:#4CAF76;background:#4CAF761f">6</div>
+      <div class="g" style="color:#6f9e33;border-color:#8BC34A;background:#8BC34A1f">5</div>
+      <div class="g" style="color:#d97f00;border-color:#FF9500;background:#FF95001f">4</div>
+      <div class="g" style="color:#FF5722;background:#FF57221f">3</div>
+      <div class="g" style="color:#F03333;background:#F033331f">2</div>
+      <div class="g" style="color:#E63030;background:#E630301f">1</div>
+    </div>
+  </body>
+</html>

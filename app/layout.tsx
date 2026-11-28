@@ -11,6 +11,8 @@ import BuyMeCoffeeWidget from "@/components/BuyMeCoffeeWidget";
 const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
+  // Base de las URLs absolutas de la vista previa (og:image sale de app/opengraph-image.png).
+  metadataBase: new URL("https://lupapp.vercel.app"),
   title: "Lupapp — Ponemos los alimentos chilenos bajo la lupa",
   description:
     "¿Qué nota le pondrías a lo que comes? Lupapp califica productos chilenos del 1.0 al 7.0 según sus ingredientes reales. Gratis, sin registro.",
@@ -23,8 +25,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Lupapp",
     description: "Ponemos los alimentos chilenos bajo la lupa",
+    url: "/",
+    siteName: "Lupapp",
     locale: "es_CL",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
   },
 };
 
